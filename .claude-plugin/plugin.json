@@ -8,7 +8,7 @@
   "repository": "https://github.com/AhaSlides-Product/ahaslides-claude-plugin",
   "license": "MIT",
   "keywords": ["presentation", "quiz", "poll", "survey", "audience-engagement", "slides", "mcp", "elearning", "course"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://help.ahaslides.com/",
   "privacyPolicyUrl": "https://ahaslides.com/privacy/",
   "termsOfServiceUrl": "https://ahaslides.com/terms/"
